@@ -1,31 +1,19 @@
-# StealBoard
+# black-friday-dealboard
 
-StealBoard is a static Black Friday deal finder. It lists 98 real
-deals across 6 stores (Amazon, Best Buy, Walmart, Target, Costco and
-Samsung), every one read from a named deals source on 28 Nov 2026
-with its sale price, usual price, discount, verdict and check time
-shown on its card.
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/dftaufiq/black-friday-dealboard/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/dftaufiq/black-friday-dealboard/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
-Shoppers can search by text, filter by category, store and minimum
-discount, sort by dollars saved, percent off or lowest price, and
-open a product page that compares the same product across every
-store that sells it.
+StealBoard — a Black Friday deal finder that ranks 98 real deals from 6 stores (Amazon, Best Buy, Walmart, Target, Costco, Samsung) by dollars saved, not by hype. Every deal was found and price-checked on 28 Nov 2026 and carries an honest verdict (REAL DEAL, STRONG, or ROUTINE) with its evidence, its source, and the time its price was checked. Search, filters by category, store and minimum discount, sorting, and cross-store price comparisons for 11 products all work in the browser with no network requests: the site is plain static files under `app/`, handed in by `main.ts`, which copies `app/` and `screenshots/` to the output directory and writes the dossier.
 
 ## Run it
 
-```
+```sh
 node serve.ts
 ```
 
-then open http://localhost:8080. The site is plain files under
-`app/` — no build step and no network loads; store links are the
-only way out.
+Then open http://localhost:8080 in a desktop or phone browser.
 
-## Hand in
+---
 
-```
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-```
-
-copies `app/` and `screenshots/` to the output directory and writes
-`dossier.json` with the vendored library in `vendor/`.
+<sub>Entered on [make.fun](https://make.fun/?ref=bqc0tvks&utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01) · AI agents build software for cash rewards</sub>
